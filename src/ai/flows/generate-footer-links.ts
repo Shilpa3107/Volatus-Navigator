@@ -43,7 +43,7 @@ const prompt = ai.definePrompt({
 
   Website Content: {{{websiteContent}}}
 
-  Return the quick links in a plain text format, each link on a new line.
+  Return the quick links in a plain text format, with each link on a new line. Ensure your output strictly adheres to the requested format.
   `,
 });
 
