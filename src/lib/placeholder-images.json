@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "An impressive aerial shot of a drone flying over a vast landscape, representing the scope of Volatus Aerospace.",
+      "imageUrl": "https://images.unsplash.com/photo-1650574488824-5cd0eac7d191?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkcm9uZSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NjM5NzAxOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone landscape"
+    },
+    {
+      "id": "drones-equipment",
+      "description": "A close-up shot of a high-tech drone, highlighting its features.",
+      "imageUrl": "https://images.unsplash.com/photo-1631021947936-811f7d6aaa9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcm9uZSUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzYzOTIwMzE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone technology"
+    },
+    {
+      "id": "training-education",
+      "description": "A group of people in a classroom setting, learning to pilot drones.",
+      "imageUrl": "https://images.unsplash.com/photo-1596740327709-1645e2562a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcm9uZSUyMHRyYWluaW5nfGVufDB8fHx8MTc2Mzk4MTE4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone training"
+    },
+    {
+      "id": "infrastructure-inspection",
+      "description": "A drone inspecting a large structure like a bridge or wind turbine.",
+      "imageUrl": "https://images.unsplash.com/photo-1526593740665-f57a5d42dd0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcm9uZSUyMGluc3BlY3Rpb258ZW58MHx8fHwxNzYzOTgxMTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone inspection"
+    },
+    {
+      "id": "specialized-services",
+      "description": "A drone performing a specialized task, like agricultural spraying.",
+      "imageUrl": "https://images.unsplash.com/photo-1713952152768-5f28b8093166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcm9uZSUyMGFncmljdWx0dXJlfGVufDB8fHx8MTc2Mzg5MTM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone agriculture"
+    },
+    {
+      "id": "about-us",
+      "description": "A modern office interior representing the corporate side of Volatus Aerospace.",
+      "imageUrl": "https://images.unsplash.com/photo-1657978837950-03646a7c7b9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzYzOTA1NTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
+    }
+  ]
 }
